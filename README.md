@@ -75,7 +75,7 @@ smart-oee-ai-copilot/
 ## Run Locally
 
 ```bash
-git clone https://github.com/<pedrofrancabarros-byte>/smart-oee-ai-copilot.git
+git clone https://github.com/pedrofrancabarros-byte/smart-oee-ai-copilot.git
 cd smart-oee-ai-copilot
 pip install -r requirements.txt
 streamlit run app.py
