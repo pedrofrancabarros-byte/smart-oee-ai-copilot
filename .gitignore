@@ -1,0 +1,14 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & local environment variables (NEVER commit API keys)
+.env
+.streamlit/secrets.toml
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
