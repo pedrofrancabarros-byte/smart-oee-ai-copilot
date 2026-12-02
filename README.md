@@ -1,6 +1,6 @@
 # Smart OEE Loss Tree & AI Shift Copilot
 
-> **Live Interactive Demo:** [Launch Streamlit App]([LIVE_APP_URL]) *(no setup required — runs directly in your browser)*
+> **Live Interactive Demo:** [Launch Streamlit App](https://smart-oee-ai-copilot-zhpqfwkebwylv7sakvzzmv.streamlit.app/) *(no setup required — runs directly in your browser)*
 
 An end-to-end Operational Excellence & Industrial Analytics platform (**SQL + Python + Hybrid LLM + Streamlit**) designed for high-speed multi-station manufacturing lines (FMCG, MedTech, and Precision Micro-Machining in French-speaking Switzerland).
 
